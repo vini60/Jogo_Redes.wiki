@@ -1,5 +1,5 @@
-Welcome to the Jogo_Redes wiki!
+##Welcome to the Jogo_Redes wiki!
 
-Select your language / Selecione seu idioma<br><br>
+####_Select your language / Selecione seu idioma_<br><br>
 [Português](https://github.com/vini60/Jogo_Redes/wiki/Portugu%C3%AAs)<br><br>
 [English](https://github.com/vini60/Jogo_Redes/wiki/English)
